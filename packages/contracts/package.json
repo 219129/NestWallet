@@ -1,0 +1,10 @@
+{
+  "name": "@nestwallet/contracts",
+  "version": "0.1.0",
+  "description": "NestWallet 的智能合约",
+  "scripts": {
+    "build": "forge build",
+    "test": "forge test",
+    "deploy": "forge script script/Deploy.s.sol"
+  }
+}
